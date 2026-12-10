@@ -1,13 +1,60 @@
-Shubhanshu Mishra — Cinematic Portfolio
-Files
-index.html — portfolio page structure and content
-style.css — dark cinematic styling, responsive layout and animations
-script.js — loading screen, scroll reveals, navigation and cursor interactions
-Run locally
-Keep all three files in the same folder and open index.html in a browser.
-Publish with GitHub Pages
-Create a GitHub repository.
-Upload all three files to the repository root.
-Open Settings → Pages.
-Choose Deploy from a branch, select main and / (root), then Save.
-The page uses Google Fonts over the internet. All core layout, styling and interactions are in the three files above.
+Shubhanshu Mishra | Personal Portfolio
+
+A modern, cinematic and responsive personal portfolio website built to showcase my skills, projects, certifications and learning journey as an aspiring software developer.
+
+🌐 Live Portfolio
+
+"Visit My Portfolio" (https://shubhanshu-mishra85.github.io/)
+
+👨‍💻 About Me
+
+Hi, I'm Shubhanshu Mishra, a BCA student at Maharishi University of Information Technology (MUIT), Lucknow.
+
+I'm passionate about technology, programming and software development. I enjoy learning new concepts and building practical projects to improve my technical skills.
+
+🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (used for website functionality and animations)
+
+💡 Skills
+
+- C Programming
+- Java
+- DBMS
+- MySQL & SQL
+- HTML & CSS
+- GitHub
+
+🚀 Featured Projects
+
+1. VitalLoop – Blood Resource Network
+
+A web-based project focused on connecting blood donors and people in need.
+
+"View Project" (https://shubhanshu-mishra85.github.io/vitalloop-blood-resource-network/#donor)
+
+2. College Website
+
+A website project created to practice web development fundamentals.
+
+"View Project" (https://shubhanshu-mishra85.github.io/web-development-project/)
+
+📜 Certifications
+
+- Introduction to Data Analytics – Simplilearn
+- Excel Automation using ChatGPT – Simplilearn
+- Beginners Guide to Ethical Hacking – Simplilearn
+
+📬 Connect With Me
+
+- GitHub: "Shubhanshu-mishra85" (https://github.com/Shubhanshu-mishra85)
+- LinkedIn: "Shubhanshu Mishra" (https://linkedin.com/in/shubhanshu-mishra-)
+- Email: "shivamamethiup@gmail.com" (mailto:shivamamethiup@gmail.com)
+
+---
+
+⭐ Thanks for visiting my portfolio repository!
+
+Always learning. Always building. Always improving.
